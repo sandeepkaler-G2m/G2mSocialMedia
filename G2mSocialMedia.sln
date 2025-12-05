@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G2mSocialMedia", "G2mSocialMedia.csproj", "{EA5544A3-0C9D-417C-8889-CB18D05858AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA5544A3-0C9D-417C-8889-CB18D05858AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA5544A3-0C9D-417C-8889-CB18D05858AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA5544A3-0C9D-417C-8889-CB18D05858AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA5544A3-0C9D-417C-8889-CB18D05858AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6F3CE1ED-F82B-4EA4-8E3A-CE40DD634CE5}
+	EndGlobalSection
+EndGlobal
